@@ -1,15 +1,14 @@
-# Welcome to the Wiki wiki!
+# Welcome to the R3N REN-C Design wiki!
 
 Wiki entries for various subjects can be put in here.
 
-Example wiki for
-
-64 bit REN-C (Not needed, REn-C is 64 bit already)
+Example designs for
 
 Implementation of GUI for REN-C
+
 Implementation of sound for REN-C
 
-Multiprocessing for REN-C (let REN-C use the cores of your machine instead of just one)
+Multiprocessing for REN-C (let REN-C use all the cores of your machine instead of just one)
 
 Access the Graphics processor of the computer using REN-C
 
