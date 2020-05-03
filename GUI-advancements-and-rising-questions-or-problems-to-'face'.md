@@ -32,4 +32,6 @@ Now we will change the label when the button is pushed and depending on the chec
 Here we see that the Rebol code can reference the other elements.
 
 Now how will this refer to the created view structure? And how are the changes to be reflected to the GUI? 
-Certainly the layout function does not recreate the whole interface again from the now changed(?) input layout block? 
+Certainly the layout function does not recreate the whole interface again from the now changed(?) input layout block! No, but also in R2 if you wanted to see the changes put to effect, you had to call the function 'show.
+
+So there is to be some magic to make 'show update the GTK for the window or GUI element(s).
