@@ -18,6 +18,18 @@ GOB! stands for Graphic(al) OBject, the exclamation mark says it is a Rebol type
 
 To keep it short, the GOB! holds the various proprieties of an element. It can be all kinds of element, a window, a button, an image and so on.
 
+The GOB!'s are created from the information coming from the input block given to the VIEW function.
+
+From the GOB!s the information is taken to create the interface (using GTK3).
+
+Because the information to display can depend on the actions taken by the user, the showing of the graphic elements cannot be done from the original view-block. Doing that would mean that elements that were hidden or show or altered can reappear in their original state.
+
+Traversing the GOB!s 
+
+Original handling code for GOB! type can be found at [t-gob.c](https://github.com/zsx/r3/blob/atronix/src/core/t-gob.c).
+
+And in the r3-gui.r [sourcecode](https://github.com/angerangel/r3bazaar/blob/master/builds/windows/r3-gui.r) there can be examples found on how to deal with GOB!s.
+
 
 
 
